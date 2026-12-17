@@ -20,6 +20,66 @@
         {
             "name": "roboticist",
 			"copyright": "Flareguy, Cvlancer"
+        },
+        {
+            "name": "surgeon",
+			"copyright": "Flareguy, Drazamuffin"
+        },
+        {
+            "name": "brigmed",
+			"copyright": "Flareguy, Drazamuffin"
+        },
+        {
+            "name": "dutyoff",
+			"copyright": "Flareguy, Drazamuffin"
+        },
+        {
+            "name": "miner",
+			"copyright": "Flareguy, Drazamuffin"
+        },
+        {
+            "name": "salvitg",
+			"copyright": "Flareguy, Drazamuffin"
+        },
+        {
+            "name": "salvmed",
+			"copyright": "Flareguy, Drazamuffin"
+        },
+        {
+            "name": "salvlead",
+			"copyright": "Flareguy, Drazamuffin"
+        },
+        {
+            "name": "bso",
+			"copyright": "Flareguy, Drazamuffin"
+        },
+        {
+            "name": "iaa",
+			"copyright": "Flareguy, Drazamuffin"
+        },
+        {
+            "name": "magi",
+			"copyright": "Flareguy, Drazamuffin"
+        },
+        {
+            "name": "ntr",
+			"copyright": "Flareguy, Drazamuffin"
+        },
+        {
+            "name": "ntncmarine",
+			"copyright": "Flareguy, Drazamuffin"
+        },
+        {
+            "name": "tsfmarine",
+			"copyright": "Flareguy, Drazamuffin"
+        },
+        {
+            "name": "sovietmarine",
+			"copyright": "Flareguy, Drazamuffin"
+        },
+        {
+            "name": "sovietgrunt",
+			"copyright": "Flareguy, Drazamuffin"
         }
     ]
 }

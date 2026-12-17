@@ -9,3 +9,183 @@
     state: roboticist
   - type: SpeakOnTrigger
     pack: FigurinesRoboticist
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineSalvageITG
+  name: salvage specialist figure
+  description: A figurine depicting a Salvage Specialist wielding a crusher. The main grunt of any ITG Salvage Reclemation team.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: salvitg
+  - type: SpeakOnTrigger
+    pack: FigurinesRoboticist
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineSalvageMedic
+  name: salvage medic figure
+  description: A figurine depicting an avali Salvage Medic wielding a proto-kenetic accelerator. The personal corpsman for a ITG Salvage Reclemation team.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: salvmed
+  - type: SpeakOnTrigger
+    pack: FigurinesRoboticist
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineSalvageLead
+  name: salvage lead figure
+  description: A figurine depicting a rodentia Salvage Lead, wielding a crusher glaive. The team lead and manager of an ITG Salvage Reclemation team.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: salvlead
+  - type: SpeakOnTrigger
+    pack: FigurinesRoboticist
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineMiner
+  name: mining specialist figure
+  description: A figurine depicting a dwarven mining specialist pickaxe in hand. Just like the real thing, this figurine wont mine anything for you either.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: surgeon
+  - type: SpeakOnTrigger
+    pack: FigurinesRoboticist
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineBrigMedic
+  name: brig medic figure
+  description: A figurine depicting a laspi Brig Medic probably already overwhelmed with work
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: brigmed
+  - type: SpeakOnTrigger
+    pack: FigurinesRoboticist
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineDutyOfficer
+  name: duty officer figure
+  description: A figurine depicting a thaven Duty Officer gripping a Peacekeeper.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: dutyoff
+  - type: SpeakOnTrigger
+    pack: FigurinesRoboticist
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineSurgeon
+  name: surgeon figure
+  description: A figurine depicting a felinoid surgeon carrying a scaple and retractor.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: surgeon
+  - type: SpeakOnTrigger
+    pack: FigurinesRoboticist
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineIAA
+  name: internal affairs agent figure
+  description: A figurine depicting a lagomorph Internal Affairs Agent holding a briefcase, comes with a real theoretical degree in law.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: iaa
+  - type: SpeakOnTrigger
+    pack: FigurinesRoboticist
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineMagistrate
+  name: magistrate figure
+  description: A figurine depicting a aielith Magistrate gripping a gavel ready to enforce the blind hand of the law.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: magi
+  - type: SpeakOnTrigger
+    pack: FigurinesRoboticist
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineNTR
+  name: Nanotrasen representative figure
+  description: A figurine depicting a Nanotrasen Representative, probably a junior executive that management wants to turn up dead.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: ntr
+  - type: SpeakOnTrigger
+    pack: FigurinesRoboticist
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineBSO
+  name: blueshield officer figure
+  description: A figurine depicting a vulpkanin blueshield officer. Station command's own personal medi- bodyguard, rather...
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: bso
+  - type: SpeakOnTrigger
+    pack: FigurinesRoboticist
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineNTNCMarine
+  name: NTNC marine figure
+  description: A figurine depicting a Nanotrasen Naval Corps Marine. Dont let the name fool you, they're legally still just a PMC.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: ntncmarine
+  - type: SpeakOnTrigger
+    pack: FigurinesRoboticist
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineTSFMarine
+  name: TSF marine figure
+  description: A figurine depicting a Trans-Solar Federation Marine wielding an M52 battle rifle.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: tsfmarine
+  - type: SpeakOnTrigger
+    pack: FigurinesRoboticist
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineComrade
+  name: USSP Soldier figure
+  description: A figurine depicting a United Soviet Socialist Planets Soldier, either a volunteer or criminal convicted of non-treasonous crimes.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: soviet
+  - type: SpeakOnTrigger
+    pack: FigurinesRoboticist
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineUSSPMarine
+  name: USSP Marine figure
+  description: A figurine depicting a United Soviet Socialist Planets Marine holding a Kalashnikov, the rifle of the rebelion and revolution for nearly 500 years.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: sovietmarine
+  - type: SpeakOnTrigger
+    pack: FigurinesRoboticist

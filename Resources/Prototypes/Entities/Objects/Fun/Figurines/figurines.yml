@@ -192,16 +192,18 @@
   - type: SpeakOnTrigger
     pack: FigurinesCargoTech
 
-- type: entity
-  parent: BaseFigurine
-  id: ToyFigurineSalvage
-  name: salvage specialist figure
-  description: A figurine depicting a Salvage Specialist holding a survival knife.
-  components:
-  - type: Sprite
-    state: salvage
-  - type: SpeakOnTrigger
-    pack: FigurinesSalvage
+# -- STARLIGHT --
+#- type: entity
+#  parent: BaseFigurine
+#  id: ToyFigurineSalvage
+#  name: salvage specialist figure
+#  description: A figurine depicting a Salvage Specialist holding a survival knife.
+#  components:
+#  - type: Sprite
+#    state: salvage
+#  - type: SpeakOnTrigger
+#    pack: FigurinesSalvage
+# -- STARLIGHT --
 
 - type: entity
   parent: BaseFigurine
