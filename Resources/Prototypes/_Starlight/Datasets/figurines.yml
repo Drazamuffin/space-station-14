@@ -3,3 +3,99 @@
   values:
     prefix: figurines-roboticist-
     count: 9
+
+- type: localizedDataset
+  id: FigurinesSalvageITG
+  values:
+    prefix: figurines-salvageitg-
+    count: 8
+
+- type: localizedDataset
+  id: FigurinesSalvageMedic
+  values:
+    prefix: figurines-salvagemed-
+    count: 7
+
+- type: localizedDataset
+  id: FigurinesSalvageLead
+  values:
+    prefix: figurines-salvagelead-
+    count: 6
+
+- type: localizedDataset
+  id: FigurinesMiner
+  values:
+    prefix: figurines-miner-
+    count: 8
+
+- type: localizedDataset
+  id: FigurinesMailtech
+  values:
+    prefix: figurines-mailtech-
+    count: 6
+
+- type: localizedDataset
+  id: FigurinesBrigmed
+  values:
+    prefix: figurines-brigmed-
+    count: 7
+
+- type: localizedDataset
+  id: FigurinesDutyoff
+  values:
+    prefix: figurines-dutyoff-
+    count: 6
+
+- type: localizedDataset
+  id: FigurinesSurgeon
+  values:
+    prefix: figurines-surgeon-
+    count: 6
+
+- type: localizedDataset
+  id: FigurinesIaa
+  values:
+    prefix: figurines-iaa-
+    count: 9
+
+- type: localizedDataset
+  id: FigurinesMagistrate
+  values:
+    prefix: figurines-magistrate-
+    count: 8
+
+- type: localizedDataset
+  id: FigurinesNTR
+  values:
+    prefix: figurines-ntr-
+    count: 8
+
+- type: localizedDataset
+  id: FigurinesBso
+  values:
+    prefix: figurines-bso-
+    count: 7
+
+- type: localizedDataset
+  id: FigurinesMarineNtnc
+  values:
+    prefix: figurines-ntncmarine-
+    count: 8
+
+- type: localizedDataset
+  id: FigurinesMarineTsf
+  values:
+    prefix: figurines-tsfmarine-
+    count: 9
+
+- type: localizedDataset
+  id: FigurinesUsspSoldier
+  values:
+    prefix: figurines-usspsoldier-
+    count: 9
+
+- type: localizedDataset
+  id: FigurinesMarineUssp
+  values:
+    prefix: figurines-usspmarine-
+    count: 9

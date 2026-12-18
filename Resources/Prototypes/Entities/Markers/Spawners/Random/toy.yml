@@ -140,9 +140,19 @@
     # Cargo
     - id: ToyFigurineQuartermaster
     - id: ToyFigurineCargoTech
-    - id: ToyFigurineSalvage
+    - id: ToyFigurineMiner  # Starlight-edit - Salvage -> Mining
+    - id: ToyFigurineMailtech
+    # ITG  - Starlight
+    - id: ToyFigurineSalvageITG # Starlight
+    - id: ToyFigurineSalvageMedic # Starlight
+    - id: ToyFigurineSalvageLead # Starlight
     # Command
     - id: ToyFigurineCaptain
+    # Nanotrasen - Starlight
+    - id: ToyFigurineIAA # Starlight
+    - id: ToyFigurineMagistrate # Starlight
+    - id: ToyFigurineBSO # Starlight
+    - id: ToyFigurineNTR # Starlight
     # Engineering
     - id: ToyFigurineChiefEngineer
     - id: ToyFigurineEngineer
@@ -152,6 +162,7 @@
     - id: ToyFigurineChemist
     - id: ToyFigurineParamedic
     - id: ToyFigurineMedicalDoctor
+    - id: ToyFigurineSurgeon # Starlight
     # Science
     - id: ToyFigurineResearchDirector
     - id: ToyFigurineScientist
@@ -161,6 +172,8 @@
     - id: ToyFigurineWarden
     - id: ToyFigurineDetective
     - id: ToyFigurineSecurity
+    - id: ToyFigurineBrigMedic # Starlight
+    - id: ToyFigurineDutyOfficer # Starlight
     # Service
     - id: ToyFigurineHeadOfPersonnel
     - id: ToyFigurineAssistant # Starlight-edit - Passenger -> Assistant
@@ -203,6 +216,10 @@
     - id: ToyFigurineSkeleton
     - id: ToyNuke
     - id: ToyFigurineOwlman
+    - id: ToyFigurineNTNCMarine # Starlight
+    - id: ToyFigurineTSFMarine # Starlight
+    - id: ToyFigurineComrade # Starlight
+    - id: ToyFigurineUSSPMarine # Starlight
     - !type:NestedSelector
       tableId: AllFigurineMechsTable
 

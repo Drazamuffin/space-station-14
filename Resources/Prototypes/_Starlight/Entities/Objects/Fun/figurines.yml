@@ -2,7 +2,7 @@
   parent: BaseFigurine
   id: ToyFigurineRoboticist
   name: roboticist figure
-  description: A figurine depicting a Roboticist probably planning to build a robot.
+  description: A figurine depicting a Roboticist, probably planning to build a robot.
   components:
   - type: Sprite
     sprite: _Starlight/Objects/Fun/figurines.rsi
@@ -20,7 +20,7 @@
     sprite: _Starlight/Objects/Fun/figurines.rsi
     state: salvitg
   - type: SpeakOnTrigger
-    pack: FigurinesRoboticist
+    pack: FigurinesSalvageITG
 
 - type: entity
   parent: BaseFigurine
@@ -32,7 +32,7 @@
     sprite: _Starlight/Objects/Fun/figurines.rsi
     state: salvmed
   - type: SpeakOnTrigger
-    pack: FigurinesRoboticist
+    pack: FigurinesSalvageMedic
 
 - type: entity
   parent: BaseFigurine
@@ -44,19 +44,31 @@
     sprite: _Starlight/Objects/Fun/figurines.rsi
     state: salvlead
   - type: SpeakOnTrigger
-    pack: FigurinesRoboticist
+    pack: FigurinesSalvageLead
 
 - type: entity
   parent: BaseFigurine
   id: ToyFigurineMiner
   name: mining specialist figure
-  description: A figurine depicting a dwarven mining specialist pickaxe in hand. Just like the real thing, this figurine wont mine anything for you either.
+  description: A figurine depicting a dwarven Mining Specialist pickaxe in hand. Just like the real thing, this figurine wont mine anything for you either.
   components:
   - type: Sprite
     sprite: _Starlight/Objects/Fun/figurines.rsi
-    state: surgeon
+    state: miner
   - type: SpeakOnTrigger
-    pack: FigurinesRoboticist
+    pack: FigurinesMiner
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineMailtech
+  name: mail technician figure
+  description: A figurine depicting an IPC mail technician wearing a pair of roller blades. It seems to come pre-damaged.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: mailtech
+  - type: SpeakOnTrigger
+    pack: FigurinesMailtech
 
 - type: entity
   parent: BaseFigurine
@@ -68,7 +80,7 @@
     sprite: _Starlight/Objects/Fun/figurines.rsi
     state: brigmed
   - type: SpeakOnTrigger
-    pack: FigurinesRoboticist
+    pack: FigurinesBrigmed
 
 - type: entity
   parent: BaseFigurine
@@ -80,7 +92,7 @@
     sprite: _Starlight/Objects/Fun/figurines.rsi
     state: dutyoff
   - type: SpeakOnTrigger
-    pack: FigurinesRoboticist
+    pack: FigurinesDutyoff
 
 - type: entity
   parent: BaseFigurine
@@ -92,7 +104,7 @@
     sprite: _Starlight/Objects/Fun/figurines.rsi
     state: surgeon
   - type: SpeakOnTrigger
-    pack: FigurinesRoboticist
+    pack: FigurinesSurgeon
 
 - type: entity
   parent: BaseFigurine
@@ -104,31 +116,31 @@
     sprite: _Starlight/Objects/Fun/figurines.rsi
     state: iaa
   - type: SpeakOnTrigger
-    pack: FigurinesRoboticist
+    pack: FigurinesIaa
 
 - type: entity
   parent: BaseFigurine
   id: ToyFigurineMagistrate
   name: magistrate figure
-  description: A figurine depicting a aielith Magistrate gripping a gavel ready to enforce the blind hand of the law.
+  description: A figurine depicting a aielith Magistrate gripping a gavel, ready to enforce the blind hand of the law.
   components:
   - type: Sprite
     sprite: _Starlight/Objects/Fun/figurines.rsi
     state: magi
   - type: SpeakOnTrigger
-    pack: FigurinesRoboticist
+    pack: FigurinesMagistrate
 
 - type: entity
   parent: BaseFigurine
   id: ToyFigurineNTR
   name: Nanotrasen representative figure
-  description: A figurine depicting a Nanotrasen Representative, probably a junior executive that management wants to turn up dead.
+  description: A figurine depicting a Nanotrasen Representative, probably a junior executive that a higher up wants to turn up dead.
   components:
   - type: Sprite
     sprite: _Starlight/Objects/Fun/figurines.rsi
     state: ntr
   - type: SpeakOnTrigger
-    pack: FigurinesRoboticist
+    pack: FigurinesNTR
 
 - type: entity
   parent: BaseFigurine
@@ -140,19 +152,19 @@
     sprite: _Starlight/Objects/Fun/figurines.rsi
     state: bso
   - type: SpeakOnTrigger
-    pack: FigurinesRoboticist
+    pack: FigurinesBso
 
 - type: entity
   parent: BaseFigurine
   id: ToyFigurineNTNCMarine
   name: NTNC marine figure
-  description: A figurine depicting a Nanotrasen Naval Corps Marine. Dont let the name fool you, they're legally still just a PMC.
+  description: A figurine depicting a Nanotrasen Naval Corps Marine. Dont let the name fool you, they're legally a PMC.
   components:
   - type: Sprite
     sprite: _Starlight/Objects/Fun/figurines.rsi
     state: ntncmarine
   - type: SpeakOnTrigger
-    pack: FigurinesRoboticist
+    pack: FigurinesMarineNtnc
 
 - type: entity
   parent: BaseFigurine
@@ -164,7 +176,7 @@
     sprite: _Starlight/Objects/Fun/figurines.rsi
     state: tsfmarine
   - type: SpeakOnTrigger
-    pack: FigurinesRoboticist
+    pack: FigurinesMarineTsf
 
 - type: entity
   parent: BaseFigurine
@@ -176,7 +188,7 @@
     sprite: _Starlight/Objects/Fun/figurines.rsi
     state: soviet
   - type: SpeakOnTrigger
-    pack: FigurinesRoboticist
+    pack: FigurinesUsspSoldier
 
 - type: entity
   parent: BaseFigurine
@@ -188,4 +200,4 @@
     sprite: _Starlight/Objects/Fun/figurines.rsi
     state: sovietmarine
   - type: SpeakOnTrigger
-    pack: FigurinesRoboticist
+    pack: FigurinesMarineUssp
