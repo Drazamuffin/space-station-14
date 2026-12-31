@@ -201,3 +201,27 @@
     state: sovietmarine
   - type: SpeakOnTrigger
     pack: FigurinesMarineUssp
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineMedtakDispatch
+  name: MedTak Dispatcher figure
+  description: A figurine depicting a MedTak Dispatcher, the main form of command for MedTak's tactical paramedical teams.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: medtakdispatch
+  - type: SpeakOnTrigger
+    pack: FigurinesMedtakDispatch
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyFigurineMedtakGrunt
+  name: MedTak Operator figure
+  description: A figurine depicting a MedTak Operator, part of a tactical paramedical team that offer their recovery services exclusively to paying customers.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Fun/figurines.rsi
+    state: medtakgrunt
+  - type: SpeakOnTrigger
+    pack: FigurinesMedtakGrunt

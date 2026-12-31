@@ -99,3 +99,15 @@
   values:
     prefix: figurines-usspmarine-
     count: 9
+
+- type: localizedDataset
+  id: FigurinesMedtakGrunt
+  values:
+    prefix: figurines-mtgrunt-
+    count: 8
+
+- type: localizedDataset
+  id: FigurinesMedtakDispatch
+  values:
+    prefix: figurines-mtdispatch-
+    count: 8

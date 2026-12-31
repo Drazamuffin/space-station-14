@@ -151,3 +151,21 @@ figurines-usspmarine-6 = Comrade, my suit didn't have its sealing mechanisims in
 figurines-usspmarine-7 = Commandant, no offence, are you sure we should run into the heavy pulse cannon emplacement?
 figurines-usspmarine-8 = KAHHH! Cyka- My combat visor just short circuited! I think theres something imbeded in my eye!
 figurines-usspmarine-9 = GLORIOUS SOVIET ENGINEERING IN ACTION!!
+
+figurines-mtgrunt-1 = TRIARGE SQUAD, WE GOT A GOLD CLIENT FLATLINING!!
+figurines-mtgrunt-2 = GET THE PAITENT!!
+figurines-mtgrunt-3 = No matter where you are, MedTak will find you!
+figurines-mtgrunt-4 = Triarge, recover and exfiltrate!
+figurines-mtgrunt-5 = Triarge Squad to dispatch! Client secured, moving to exfil!
+figurines-mtgrunt-6 = Medtak will always answer the call!
+figurines-mtgrunt-7 = Triarge Squad to dispatch! Its a horror show in here, theres nothing even left of the client!
+figurines-mtgrunt-8 = Triarge Squad to dispatch, requesting urgent fire relief, squad designated AV-40 rendered immobilie!
+
+figurines-mtdispatch-1 = Triarge Squad, look lively, we got a gold client down!
+figurines-mtdispatch-2 = Triarge Squad, clear a path to the client ASAP!
+figurines-mtdispatch-3 = An emergency Triarge Squad has been dispatched to your location.
+figurines-mtdispatch-4 = Dispatch to Triarge Squad, you are cleared for action. Go when ready.
+figurines-mtdispatch-5 = Dispatch to Triarge Squad. Message recieved, attempt recovery
+figurines-mtdispatch-6 = Roger that. Stay sharp and recover the client.
+figurines-mtdispatch-7 = Triarge Squad, do you read?! Repeat, Dispatch to Triarge Squad, do you read?!.
+figurines-mtdispatch-8 = Triarge Squad, this is Dispatch, your work isnt over yet, silver client biosignature just went flat.
