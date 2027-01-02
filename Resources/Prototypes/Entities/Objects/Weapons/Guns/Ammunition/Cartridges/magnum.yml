@@ -10,7 +10,7 @@
   - type: CartridgeAmmo
     proto: BulletMagnumTraceSP
   - type: Sprite
-    sprite: _Starlight\Objects\Weapons\Guns\Ammunition\Casings\magnum_casing.rsi #Starlight resprite
+    sprite: _Starlight/Objects/Weapons/Guns/Ammunition/Casings/magnum_casing.rsi #Starlight resprite
     layers:
     - state: base
       map: ["enum.AmmoVisualLayers.Base"]

@@ -10,7 +10,7 @@
   - type: CartridgeAmmo
     proto: AntiMaterielBulletTrace
   - type: Sprite
-    sprite: _Starlight\Objects\Weapons\Guns\Ammunition\Casings\antimateriel_casing.rsi #Starlight resprite
+    sprite: _Starlight/Objects/Weapons/Guns/Ammunition/Casings/antimateriel_casing.rsi #Starlight resprite
     layers:
     - state: base
       map: ["enum.AmmoVisualLayers.Base"]
